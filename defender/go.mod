@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/osquery/osquery-go v0.0.0-20260630173615-eb39ad3443df
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
